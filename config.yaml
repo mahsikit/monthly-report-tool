@@ -1,0 +1,27 @@
+metabase:
+  url: https://metabase.example.com
+
+reports:
+  - id: 1                          # Card/Question ID from Metabase URL
+    name: sales_report             # Used in filename: sales_report_2025-01-01.xlsx
+    description: Monthly Sales Report
+
+  # Add more reports below:
+  # - id: 2
+  #   name: inventory_report
+  #   description: Monthly Inventory Report
+
+email:
+  recipients:
+    - recipient1@example.com
+    - recipient2@example.com
+  subject: "Metabase Monthly Report - {date}"
+  body: |
+    Hi,
+
+    Please find attached the monthly Metabase report for {date}.
+
+    This is an automated email. Please do not reply.
+
+    Regards,
+    Metabase Automation

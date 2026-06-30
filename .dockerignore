@@ -1,0 +1,10 @@
+**/.env
+**/__pycache__/
+**/*.pyc
+*.xlsx
+*.zip
+.DS_Store
+scratch_test*.py
+metabase-automate/metabase-auto-report/reports/
+metabase-automate/metabase-auto-report/service_account.json
+.git/

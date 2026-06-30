@@ -1,0 +1,13 @@
+services:
+  client-report:
+    build: .
+    image: client-report:latest
+    container_name: client-report
+    ports:
+      - "8501:8501"
+    environment:
+      METABASE_URL: ${METABASE_URL}
+      METABASE_USERNAME: ${METABASE_USERNAME}
+      METABASE_PASSWORD: ${METABASE_PASSWORD}
+      METABASE_INSURED_CARD_ID: ${METABASE_INSURED_CARD_ID:-85}
+    restart: unless-stopped
